@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#1e3a5f">
   <title>SupersonicBee | Software Engineering &amp; Product Development</title>
-  <meta name="description" content="SupersonicBee builds custom applications, embedded platforms, and integrations. Explore our engineering services, products, and approach to prototyping.">
+  <meta name="description" content="SupersonicBee develops custom applications and embedded Linux systems, connects equipment to existing software, and tests prototypes on the hardware they will run on.">
   <link rel="canonical" href="https://www.supersonicbee.com/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="SupersonicBee | Software Engineering &amp; Product Development">
-  <meta property="og:description" content="Custom applications, embedded platforms, and integrations for engineering teams.">
+  <meta property="og:description" content="Software engineering for applications, embedded devices, and the systems that connect them.">
   <meta property="og:url" content="https://www.supersonicbee.com/">
   <meta property="og:image" content="https://www.supersonicbee.com/assets/company-logo.png">
   <meta property="og:image:alt" content="SupersonicBee logo">
@@ -36,13 +36,13 @@
     <section class="hero wrap" aria-labelledby="hero-title">
       <div class="hero-copy">
         <h1 id="hero-title">Software engineering.<br><em>Product development.</em></h1>
-        <p>Custom applications, embedded platforms, and system integration. We help engineering teams build new products and modernize the software they already run.</p>
+        <p>We build applications and the software that runs on devices. We work with your team when a new product needs an embedded platform or existing equipment needs to work with a new system.</p>
         <div class="hero-actions">
           <a class="button" href="#contact">Discuss your project <span aria-hidden="true">↗</span></a>
           <a href="#solutions">Explore services <span aria-hidden="true">↓</span></a>
         </div>
       </div>
-      <img class="system-layers" src="assets/system-layers.svg" width="460" height="300" alt="An exploded diagram shows applications above system software and device interfaces.">
+      <img class="system-layers" src="assets/system-layers.svg" width="460" height="300" alt="Engineering layers, from device interfaces through system software to applications.">
     </section>
 
     <section class="wrap section capabilities" id="solutions" aria-labelledby="solutions-title">
@@ -51,19 +51,19 @@
       <div class="capability-list">
         <article>
           <h3>Application software</h3>
-          <div><p>Build desktop applications and backend services, or modernize software your team already depends on.</p><ul class="technical-list" aria-label="Software capabilities"><li>C++ &amp; Qt applications</li><li>APIs &amp; backend services</li><li>Architecture &amp; modernization</li></ul></div>
+          <div><p>We build desktop applications and the services behind them. When modernizing an existing application, we preserve the workflows your users rely on.</p><ul class="technical-list" aria-label="Software capabilities"><li>C++ &amp; Qt applications</li><li>APIs &amp; backend services</li><li>Architecture &amp; modernization</li></ul></div>
         </article>
         <article>
-          <h3>Embedded &amp; edge</h3>
-          <div><p>Bring up Linux on your hardware and make it repeatable to build, diagnose, update, and recover.</p><ul class="technical-list" aria-label="Embedded capabilities"><li>Embedded Linux &amp; Yocto</li><li>Device services &amp; firmware integration</li><li>Updates &amp; diagnostics</li></ul></div>
+          <h3>Embedded platforms</h3>
+          <div><p>We adapt Linux to your hardware so your team can reproduce a build, diagnose faults in the field, and recover a device after a failed update.</p><ul class="technical-list" aria-label="Embedded capabilities"><li>Embedded Linux &amp; Yocto</li><li>Device services &amp; firmware integration</li><li>Updates &amp; diagnostics</li></ul></div>
         </article>
         <article>
           <h3>Device connectivity</h3>
-          <div><p>Translate equipment protocols and deliver usable data to the applications that need it.</p><ul class="technical-list" aria-label="Connectivity capabilities"><li>BLE, USB, serial &amp; CAN</li><li>MQTT &amp; network integration</li><li>Device-to-cloud data flows</li></ul></div>
+          <div><p>We write adapters that read data from equipment and translate it into a format your monitoring or business software can use.</p><ul class="technical-list" aria-label="Connectivity capabilities"><li>BLE, USB, serial &amp; CAN</li><li>MQTT &amp; network integration</li><li>Gateway integration</li></ul></div>
         </article>
         <article>
-          <h3>Intelligent systems</h3>
-          <div><p>Prototype sensor, robotics, and inference workloads. Measure how they perform on target hardware.</p><ul class="technical-list" aria-label="Intelligent systems capabilities"><li>ROS 2 &amp; sensor integration</li><li>Edge AI evaluation</li><li>Proof of concept &amp; prototyping</li></ul></div>
+          <h3>Robotics &amp; edge AI</h3>
+          <div><p>We prototype robot controls and test whether an AI model can run on the device itself, within its memory and processing limits.</p><ul class="technical-list" aria-label="Intelligent systems capabilities"><li>ROS 2 &amp; sensor integration</li><li>On-device inference</li><li>Hardware feasibility testing</li></ul></div>
         </article>
       </div>
     </section>
@@ -71,32 +71,32 @@
     <section class="scenario-section section" aria-labelledby="scenarios-title">
       <div class="wrap scenario-layout">
         <div class="scenario-intro">
-          <h2 id="scenarios-title">Example projects</h2>
-          <p>These illustrative scopes show how we could approach three common engineering problems.</p>
+          <h2 id="scenarios-title">Example project scopes</h2>
+          <p>Each example describes a problem a team might bring to us and how we would approach it.</p>
         </div>
         <div class="scenario-list">
           <details open name="scenarios">
-            <summary>Connect existing equipment to modern monitoring</summary>
+            <summary>Connect older equipment to a monitoring system</summary>
             <div class="scenario-body">
-              <p>Useful measurements are locked inside equipment with serial or proprietary interfaces.</p>
-              <dl><div><dt>Proposed approach</dt><dd>Develop a device adapter and local gateway, map the readings, and connect them to a monitoring application.</dd></div><div><dt>Potential outcome</dt><dd>Make equipment data available for monitoring while continuing to use existing hardware.</dd></div></dl>
-              <a href="#contact" data-interest="Equipment connectivity">Discuss a similar challenge</a>
+              <p>A machine reports measurements over a serial connection. The monitoring application cannot read its protocol.</p>
+              <dl><div><dt>Proposed approach</dt><dd>Read the measurements through a gateway and map each value and unit to the field the application expects.</dd></div><div><dt>Potential outcome</dt><dd>Operators could monitor readings in their existing application while keeping the machine in service.</dd></div></dl>
+              <a href="#contact" data-interest="Equipment connectivity">Discuss equipment connectivity</a>
             </div>
           </details>
           <details name="scenarios">
-            <summary>Build a maintainable embedded Linux product</summary>
+            <summary>Prepare a Linux prototype for field updates</summary>
             <div class="scenario-body">
-              <p>A working prototype needs a reproducible platform, dependable startup, and a practical path for future updates.</p>
-              <dl><div><dt>Proposed approach</dt><dd>Define a Yocto-based platform, isolate device services, add diagnostics, and test installation and recovery on the intended hardware.</dd></div><div><dt>Potential outcome</dt><dd>A repeatable software foundation that your team can build, deploy, and maintain.</dd></div></dl>
-              <a href="#contact" data-interest="Embedded Linux platform">Discuss a similar challenge</a>
+              <p>The prototype runs on the bench. Before shipping it, the team needs a repeatable installation and a way to recover if an update fails.</p>
+              <dl><div><dt>Proposed approach</dt><dd>Define the build in Yocto, capture startup diagnostics, and interrupt an update on the target hardware to test recovery.</dd></div><div><dt>Potential outcome</dt><dd>The team could recreate a known release and verify its recovery procedure before sending updates to devices in the field.</dd></div></dl>
+              <a href="#contact" data-interest="Embedded Linux platform">Discuss a Linux platform</a>
             </div>
           </details>
           <details name="scenarios">
-            <summary>Process sensor data closer to the source</summary>
+            <summary>Process sensor readings when the network is unreliable</summary>
             <div class="scenario-body">
-              <p>A connected system needs timely decisions in a location with limited bandwidth or intermittent connectivity.</p>
-              <dl><div><dt>Proposed approach</dt><dd>Evaluate local filtering or model inference on the target hardware, buffer relevant data, and synchronize with the application when a connection is available.</dd></div><div><dt>Potential outcome</dt><dd>Reduce dependence on continuous cloud access for the functions agreed in the project scope.</dd></div></dl>
-              <a href="#contact" data-interest="Edge processing">Discuss a similar challenge</a>
+              <p>A device needs to act on sensor readings even when its connection to a remote service drops.</p>
+              <dl><div><dt>Proposed approach</dt><dd>Test which readings the device can process locally. Store the results on the device and send them to the application when connectivity returns.</dd></div><div><dt>Potential outcome</dt><dd>Time-sensitive functions could continue during an outage, with results available to the remote application afterward.</dd></div></dl>
+              <a href="#contact" data-interest="Edge processing">Discuss edge processing</a>
             </div>
           </details>
         </div>
@@ -108,8 +108,8 @@
       <article class="product-entry">
         <h3><img src="assets/clinnect-light-400x100.png" width="200" height="50" alt="Clinnect"></h3>
         <div>
-          <p>A medical-device connectivity platform that brings readings from supported equipment into clinical software. Compatibility depends on the device, its interface, and the receiving system.</p>
-          <p>Currently in technical validation and pilot deployments.</p>
+          <p>Clinnect collects readings from supported medical devices and delivers them to clinical software. Support depends on the device model, its interface, and the receiving system.</p>
+          <p>The platform is in technical validation and pilot deployments.</p>
           <div class="product-links"><a href="https://clinnect.health/">Visit Clinnect</a></div>
         </div>
       </article>
@@ -120,21 +120,21 @@
       <div class="wrap">
         <div class="company-top">
           <h2 id="company-title">How we work</h2>
-          <p>SupersonicBee is an independent engineering company based in Kosovo. We develop software for clients and build products of our own.</p>
+          <p>SupersonicBee is an independent engineering company based in Kosovo. Alongside client work, we develop our own technology products.</p>
         </div>
         <div class="principles">
-          <article><h3>Understand the constraints</h3><p>Start with the workflow, existing equipment, operating environment, and the criteria a solution must meet.</p></article>
-          <article><h3>Validate the difficult parts early</h3><p>Use focused prototypes and tests to investigate interfaces, data quality, and behavior on real hardware.</p></article>
-          <article><h3>Build for the next release</h3><p>Consider diagnostics, deployment, testing, and documentation as part of the software, from the beginning.</p></article>
+          <article><h3>Define the requirements</h3><p>We start with the people who will use the system, the equipment they have, and how they will judge whether it works.</p></article>
+          <article><h3>Test the uncertain parts</h3><p>If an interface is poorly documented or a device has limited processing power, we test that constraint on the hardware before committing to a design.</p></article>
+          <article><h3>Plan for maintenance</h3><p>We consider how your team will install updates and diagnose faults while we design the software, when those decisions are easier to change.</p></article>
         </div>
-        <p class="prototypes"><strong>Exploratory prototypes</strong> Our research includes autonomous rovers for sensing and navigation, and network storage concepts for local file access and photo display.</p>
+        <p class="prototypes"><strong>Exploratory prototypes</strong> We use autonomous rover prototypes to explore sensing and navigation. We also investigate network storage for local file access and photo display.</p>
       </div>
     </section>
 
     <section class="wrap section contact-section" id="contact" aria-labelledby="contact-title">
       <div>
         <h2 id="contact-title">Discuss your project</h2>
-        <p>Tell us what you’re building, what already exists, and where you need engineering support. If you have a target platform or timeline, include it in your message.</p>
+        <p>Email us a short description of what you need to build or change. If the work involves existing hardware or software, tell us what you use today.</p>
       </div>
       <div class="contact-panel">
         <p id="inquiry-topic" hidden></p>
