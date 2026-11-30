@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e3a5f">
+  <title>SupersonicBee | Software Engineering &amp; Product Development</title>
+  <meta name="description" content="SupersonicBee builds custom applications, embedded platforms, and integrations. Explore our engineering services, products, and approach to prototyping.">
+  <link rel="canonical" href="https://www.supersonicbee.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="SupersonicBee | Software Engineering &amp; Product Development">
+  <meta property="og:description" content="Custom applications, embedded platforms, and integrations for engineering teams.">
+  <meta property="og:url" content="https://www.supersonicbee.com/">
+  <meta property="og:image" content="https://www.supersonicbee.com/assets/company-logo.png">
+  <meta property="og:image:alt" content="SupersonicBee logo">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/svg+xml" href="bee.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="SupersonicBee home"><img src="bee.svg" width="36" height="36" alt=""><span>SupersonicBee</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" hidden>Menu</button>
+      <nav id="main-nav" aria-label="Main navigation">
+        <a href="#solutions">Services</a>
+        <a href="#products">Products</a>
+        <a href="#company">Company</a>
+        <a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">Software engineering.<br><em>Product development.</em></h1>
+        <p>Custom applications, embedded platforms, and system integration. We help engineering teams build new products and modernize the software they already run.</p>
+        <div class="hero-actions">
+          <a class="button" href="#contact">Discuss your project <span aria-hidden="true">↗</span></a>
+          <a href="#solutions">Explore services <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <img class="system-layers" src="assets/system-layers.svg" width="460" height="300" alt="An exploded diagram shows applications above system software and device interfaces.">
+    </section>
+
+    <section class="wrap section capabilities" id="solutions" aria-labelledby="solutions-title">
+      <span class="anchor-alias" id="services" aria-hidden="true"></span>
+      <h2 id="solutions-title">Engineering services</h2>
+      <div class="capability-list">
+        <article>
+          <h3>Application software</h3>
+          <div><p>Build desktop applications and backend services, or modernize software your team already depends on.</p><ul class="technical-list" aria-label="Software capabilities"><li>C++ &amp; Qt applications</li><li>APIs &amp; backend services</li><li>Architecture &amp; modernization</li></ul></div>
+        </article>
+        <article>
+          <h3>Embedded &amp; edge</h3>
+          <div><p>Bring up Linux on your hardware and make it repeatable to build, diagnose, update, and recover.</p><ul class="technical-list" aria-label="Embedded capabilities"><li>Embedded Linux &amp; Yocto</li><li>Device services &amp; firmware integration</li><li>Updates &amp; diagnostics</li></ul></div>
+        </article>
+        <article>
+          <h3>Device connectivity</h3>
+          <div><p>Translate equipment protocols and deliver usable data to the applications that need it.</p><ul class="technical-list" aria-label="Connectivity capabilities"><li>BLE, USB, serial &amp; CAN</li><li>MQTT &amp; network integration</li><li>Device-to-cloud data flows</li></ul></div>
+        </article>
+        <article>
+          <h3>Intelligent systems</h3>
+          <div><p>Prototype sensor, robotics, and inference workloads. Measure how they perform on target hardware.</p><ul class="technical-list" aria-label="Intelligent systems capabilities"><li>ROS 2 &amp; sensor integration</li><li>Edge AI evaluation</li><li>Proof of concept &amp; prototyping</li></ul></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="scenario-section section" aria-labelledby="scenarios-title">
+      <div class="wrap scenario-layout">
+        <div class="scenario-intro">
+          <h2 id="scenarios-title">Example projects</h2>
+          <p>These illustrative scopes show how we could approach three common engineering problems.</p>
+        </div>
+        <div class="scenario-list">
+          <details open name="scenarios">
+            <summary>Connect existing equipment to modern monitoring</summary>
+            <div class="scenario-body">
+              <p>Useful measurements are locked inside equipment with serial or proprietary interfaces.</p>
+              <dl><div><dt>Proposed approach</dt><dd>Develop a device adapter and local gateway, map the readings, and connect them to a monitoring application.</dd></div><div><dt>Potential outcome</dt><dd>Make equipment data available for monitoring while continuing to use existing hardware.</dd></div></dl>
+              <a href="#contact" data-interest="Equipment connectivity">Discuss a similar challenge</a>
+            </div>
+          </details>
+          <details name="scenarios">
+            <summary>Build a maintainable embedded Linux product</summary>
+            <div class="scenario-body">
+              <p>A working prototype needs a reproducible platform, dependable startup, and a practical path for future updates.</p>
+              <dl><div><dt>Proposed approach</dt><dd>Define a Yocto-based platform, isolate device services, add diagnostics, and test installation and recovery on the intended hardware.</dd></div><div><dt>Potential outcome</dt><dd>A repeatable software foundation that your team can build, deploy, and maintain.</dd></div></dl>
+              <a href="#contact" data-interest="Embedded Linux platform">Discuss a similar challenge</a>
+            </div>
+          </details>
+          <details name="scenarios">
+            <summary>Process sensor data closer to the source</summary>
+            <div class="scenario-body">
+              <p>A connected system needs timely decisions in a location with limited bandwidth or intermittent connectivity.</p>
+              <dl><div><dt>Proposed approach</dt><dd>Evaluate local filtering or model inference on the target hardware, buffer relevant data, and synchronize with the application when a connection is available.</dd></div><div><dt>Potential outcome</dt><dd>Reduce dependence on continuous cloud access for the functions agreed in the project scope.</dd></div></dl>
+              <a href="#contact" data-interest="Edge processing">Discuss a similar challenge</a>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section products" id="products" aria-labelledby="products-title">
+      <h2 id="products-title">Our products</h2>
+      <article class="product-entry">
+        <h3><img src="assets/clinnect-light-400x100.png" width="200" height="50" alt="Clinnect"></h3>
+        <div>
+          <p>A medical-device connectivity platform that brings readings from supported equipment into clinical software. Compatibility depends on the device, its interface, and the receiving system.</p>
+          <p>Currently in technical validation and pilot deployments.</p>
+          <div class="product-links"><a href="https://clinnect.health/">Visit Clinnect</a></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="company-section section" id="company" aria-labelledby="company-title">
+      <span class="anchor-alias" id="approach" aria-hidden="true"></span>
+      <div class="wrap">
+        <div class="company-top">
+          <h2 id="company-title">How we work</h2>
+          <p>SupersonicBee is an independent engineering company based in Kosovo. We develop software for clients and build products of our own.</p>
+        </div>
+        <div class="principles">
+          <article><h3>Understand the constraints</h3><p>Start with the workflow, existing equipment, operating environment, and the criteria a solution must meet.</p></article>
+          <article><h3>Validate the difficult parts early</h3><p>Use focused prototypes and tests to investigate interfaces, data quality, and behavior on real hardware.</p></article>
+          <article><h3>Build for the next release</h3><p>Consider diagnostics, deployment, testing, and documentation as part of the software, from the beginning.</p></article>
+        </div>
+        <p class="prototypes"><strong>Exploratory prototypes</strong> Our research includes autonomous rovers for sensing and navigation, and network storage concepts for local file access and photo display.</p>
+      </div>
+    </section>
+
+    <section class="wrap section contact-section" id="contact" aria-labelledby="contact-title">
+      <div>
+        <h2 id="contact-title">Discuss your project</h2>
+        <p>Tell us what you’re building, what already exists, and where you need engineering support. If you have a target platform or timeline, include it in your message.</p>
+      </div>
+      <div class="contact-panel">
+        <p id="inquiry-topic" hidden></p>
+        <a class="contact-email" id="inquiry-email" href="mailto:contact@supersonicbee.com?subject=SupersonicBee%20project%20inquiry">contact@supersonicbee.com</a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-bottom"><span>© 2026 Supersonic Bee SH.P.K.</span><nav aria-label="Legal"><a href="imprint.html">Imprint</a><a href="privacy.html">Privacy</a></nav></div>
+    </div>
+  </footer>
+</body>
+</html>

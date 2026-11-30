@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="300" viewBox="0 0 460 300">
+  <defs>
+    <pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".9" fill="#d4d2cc"/>
+    </pattern>
+  </defs>
+  <rect x="7" y="8" width="260" height="284" fill="url(#dots)"/>
+  <!-- Registration lines connect corresponding corners of the three layers. -->
+  <g fill="none" stroke="#938ba0" stroke-dasharray="3 5">
+    <path d="M20 81v150m112-196v150m124-98v150M144 134v150"/>
+  </g>
+  <!-- Device layer: contacts and routed signals. -->
+  <g transform="matrix(1 .42 -1 .42 132 186)" stroke="#243e52" stroke-linejoin="round">
+    <path d="M0 0h124v112H0z" transform="translate(7 7)" fill="#263e50"/>
+    <path d="M0 0h124v112H0z" fill="#dce6ce"/>
+    <g fill="none" stroke-width="2">
+      <path d="M2 25h25l14 14h16m-55-4h20l14 14h21m51 52V83L87 62h-9m20 40V88L79 69m-74-1h23l12 12h25"/>
+    </g>
+    <rect x="53" y="34" width="31" height="31" rx="2" fill="#395746"/>
+    <path d="M10 94h24m-24 5h24m-24 5h24" stroke="#677f53" stroke-width="2"/>
+  </g>
+  <!-- Runtime layer: linked software modules. -->
+  <g transform="matrix(1 .42 -1 .42 132 110)" stroke="#5f4b8b" stroke-linejoin="round">
+    <path d="M0 0h124v112H0z" transform="translate(6 6)" fill="#827296"/>
+    <path d="M0 0h124v112H0z" fill="#e9e2ef"/>
+    <path d="M33 30h43v21m0 12v21H42" fill="none" stroke-width="2"/>
+    <g fill="#fbf9fc" stroke-width="1.8"><rect x="15" y="20" width="30" height="20"/><rect x="62" y="48" width="30" height="20"/><rect x="21" y="76" width="30" height="20"/></g>
+  </g>
+  <!-- Application layer: a window, a navigation rail, and a data view. -->
+  <g transform="matrix(1 .42 -1 .42 132 34)" stroke="#243e52" stroke-linejoin="round">
+    <path d="M0 0h124v112H0z" transform="translate(5 5)" fill="#8c9dae"/>
+    <path d="M0 0h124v112H0z" fill="#f4f6f8"/>
+    <path d="M0 0h124v18H0z" fill="#1e3a5f"/>
+    <g fill="#fff" stroke="none"><circle cx="9" cy="9" r="2"/><circle cx="17" cy="9" r="2"/><circle cx="25" cy="9" r="2"/></g>
+    <path d="M28 19v92M6 34h15m-15 9h15m-15 9h10" fill="none" stroke="#94a4b1"/>
+    <path d="M40 86V34m0 52h70" fill="none" stroke="#a4b1bb"/>
+    <path d="M42 75l15-19 15 7 13-23 20-8" fill="none" stroke="#5f4b8b" stroke-width="3"/>
+  </g>
+  <g fill="none" stroke="#87949e"><path d="M229 69l11-12h30m-41 88 11-12h30m-41 88 11-12h30"/></g>
+  <g fill="#243e52" font-family="Arial, sans-serif" font-size="20">
+    <text x="280" y="63">Applications</text>
+    <text x="280" y="139">System software</text>
+    <text x="280" y="215">Device interfaces</text>
+  </g>
+</svg>
