@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="180" viewBox="0 0 420 180">
+  <rect width="420" height="180" rx="10" fill="#fafbfd"/>
+  <g font-family="Arial, sans-serif" fill="#182e49" font-size="16">
+    <text x="16" y="27" font-weight="bold">Reading error</text>
+    <circle cx="246" cy="22" r="5" fill="#193b5b"/>
+    <text x="257" y="27">Rev A</text>
+    <path d="m331 16 6 6-6 6-6-6z" fill="#6a4989"/>
+    <text x="343" y="27">Rev B</text>
+    <rect x="120" y="74" width="276" height="52" fill="#e4eee6"/>
+    <path d="M120 74h276m-276 52h276" stroke="#729881" stroke-dasharray="4 4"/>
+    <path d="M120 100h276" stroke="#adbcc8"/>
+    <text x="105" y="79" text-anchor="end">Upper limit</text>
+    <text x="105" y="105" text-anchor="end">Zero</text>
+    <text x="105" y="131" text-anchor="end">Lower limit</text>
+    <g fill="#193b5b"><circle cx="155" cy="103" r="5"/><circle cx="249" cy="96" r="5"/><circle cx="343" cy="92" r="5"/></g>
+    <path d="m169 94 6 6-6 6-6-6z m94-9 6 6-6 6-6-6z m94-36 6 6-6 6-6-6z" fill="#6a4989"/>
+    <g text-anchor="middle"><text x="162" y="158">Low input</text><text x="256" y="158">Mid</text><text x="350" y="158">High</text></g>
+  </g>
+</svg>

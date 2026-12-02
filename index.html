@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#1e3a5f">
-  <title>SupersonicBee | Software Engineering &amp; Product Development</title>
-  <meta name="description" content="SupersonicBee develops custom applications and embedded Linux systems, connects equipment to existing software, and tests prototypes on the hardware they will run on.">
+  <title>SupersonicBee | Embedded Engineering &amp; Hardware Testing</title>
+  <meta name="description" content="Embedded software development, board bring-up and hardware-in-the-loop testing for medical device and industrial automation teams.">
   <link rel="canonical" href="https://www.supersonicbee.com/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="SupersonicBee | Software Engineering &amp; Product Development">
-  <meta property="og:description" content="Software engineering for applications, embedded devices, and the systems that connect them.">
+  <meta property="og:title" content="SupersonicBee | Embedded Engineering &amp; Hardware Testing">
+  <meta property="og:description" content="Embedded software development, board bring-up and hardware-in-the-loop testing for medical device and industrial automation teams.">
   <meta property="og:url" content="https://www.supersonicbee.com/">
   <meta property="og:image" content="https://www.supersonicbee.com/assets/company-logo.png">
   <meta property="og:image:alt" content="SupersonicBee logo">
@@ -26,23 +26,23 @@
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" hidden>Menu</button>
       <nav id="main-nav" aria-label="Main navigation">
         <a href="#solutions">Services</a>
-        <a href="#products">Products</a>
+        <a href="#products">Projects</a>
         <a href="#company">Company</a>
-        <a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+        <a class="nav-contact" href="#contact">Contact</a>
       </nav>
     </div>
   </header>
   <main id="main">
     <section class="hero wrap" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <h1 id="hero-title">Software engineering.<br><em>Product development.</em></h1>
-        <p>We build applications and the software that runs on devices. We work with your team when a new product needs an embedded platform or existing equipment needs to work with a new system.</p>
+        <h1 id="hero-title">Embedded systems<br><em>engineering.</em></h1>
+        <p>We develop firmware, bring up new boards and build hardware-in-the-loop (HIL) test benches for teams designing medical devices, industrial controls and machinery.</p>
         <div class="hero-actions">
-          <a class="button" href="#contact">Discuss your project <span aria-hidden="true">↗</span></a>
-          <a href="#solutions">Explore services <span aria-hidden="true">↓</span></a>
+          <a class="button" href="#contact">Discuss your project</a>
+          <a href="#scopes">View project scopes</a>
         </div>
       </div>
-      <img class="system-layers" src="assets/system-layers.svg" width="460" height="300" alt="Engineering layers, from device interfaces through system software to applications.">
+      <img class="system-layers" src="assets/system-layers.svg" width="480" height="302" alt="Hardware-in-the-loop bench. A simulated machine sends sensor signals to a physical controller board. The board’s control outputs drive the simulation.">
     </section>
 
     <section class="wrap section capabilities" id="solutions" aria-labelledby="solutions-title">
@@ -50,95 +50,169 @@
       <h2 id="solutions-title">Engineering services</h2>
       <div class="capability-list">
         <article>
-          <h3>Application software</h3>
-          <div><p>We build desktop applications and the services behind them. When modernizing an existing application, we preserve the workflows your users rely on.</p><ul class="technical-list" aria-label="Software capabilities"><li>C++ &amp; Qt applications</li><li>APIs &amp; backend services</li><li>Architecture &amp; modernization</li></ul></div>
+          <h3>Embedded software</h3>
+          <p>We write the drivers that read your sensors and the control software that acts on those readings. On Linux devices, we package both in a reproducible system image.</p>
+          <ul class="technical-list"><li>C and C++</li><li>Embedded Linux and Yocto</li></ul>
         </article>
         <article>
-          <h3>Embedded platforms</h3>
-          <div><p>We adapt Linux to your hardware so your team can reproduce a build, diagnose faults in the field, and recover a device after a failed update.</p><ul class="technical-list" aria-label="Embedded capabilities"><li>Embedded Linux &amp; Yocto</li><li>Device services &amp; firmware integration</li><li>Updates &amp; diagnostics</li></ul></div>
+          <h3>Hardware integration</h3>
+          <p>When a new board boots but a peripheral stays silent, we compare the schematic, bus signals and driver behavior to find where communication stops.</p>
+          <ul class="technical-list"><li>Board bring-up</li><li>Sensor and bus interfaces</li></ul>
         </article>
         <article>
-          <h3>Device connectivity</h3>
-          <div><p>We write adapters that read data from equipment and translate it into a format your monitoring or business software can use.</p><ul class="technical-list" aria-label="Connectivity capabilities"><li>BLE, USB, serial &amp; CAN</li><li>MQTT &amp; network integration</li><li>Gateway integration</li></ul></div>
+          <h3>Device verification</h3>
+          <p>We turn manual bench checks into tests your QA team can rerun. Each result records the board revision, firmware build and measurements behind the pass or fail.</p>
+          <ul class="technical-list"><li>On-target automation</li><li>Timing and recovery tests</li></ul>
         </article>
         <article>
-          <h3>Robotics &amp; edge AI</h3>
-          <div><p>We prototype robot controls and test whether an AI model can run on the device itself, within its memory and processing limits.</p><ul class="technical-list" aria-label="Intelligent systems capabilities"><li>ROS 2 &amp; sensor integration</li><li>On-device inference</li><li>Hardware feasibility testing</li></ul></div>
+          <h3>Hardware-in-the-loop</h3>
+          <p>We connect a physical controller to a simulated machine. For robotics benches, we use the Robot Operating System (ROS or ROS 2) to exchange commands and sensor feedback with Gazebo.</p>
+          <ul class="technical-list"><li>Sensor and load simulation</li><li>Fault injection and response timing</li></ul>
         </article>
       </div>
     </section>
 
-    <section class="scenario-section section" aria-labelledby="scenarios-title">
-      <div class="wrap scenario-layout">
-        <div class="scenario-intro">
-          <h2 id="scenarios-title">Example project scopes</h2>
-          <p>Each example describes a problem a team might bring to us and how we would approach it.</p>
-        </div>
-        <div class="scenario-list">
-          <details open name="scenarios">
-            <summary>Connect older equipment to a monitoring system</summary>
-            <div class="scenario-body">
-              <p>A machine reports measurements over a serial connection. The monitoring application cannot read its protocol.</p>
-              <dl><div><dt>Proposed approach</dt><dd>Read the measurements through a gateway and map each value and unit to the field the application expects.</dd></div><div><dt>Potential outcome</dt><dd>Operators could monitor readings in their existing application while keeping the machine in service.</dd></div></dl>
-              <a href="#contact" data-interest="Equipment connectivity">Discuss equipment connectivity</a>
-            </div>
-          </details>
-          <details name="scenarios">
-            <summary>Prepare a Linux prototype for field updates</summary>
-            <div class="scenario-body">
-              <p>The prototype runs on the bench. Before shipping it, the team needs a repeatable installation and a way to recover if an update fails.</p>
-              <dl><div><dt>Proposed approach</dt><dd>Define the build in Yocto, capture startup diagnostics, and interrupt an update on the target hardware to test recovery.</dd></div><div><dt>Potential outcome</dt><dd>The team could recreate a known release and verify its recovery procedure before sending updates to devices in the field.</dd></div></dl>
-              <a href="#contact" data-interest="Embedded Linux platform">Discuss a Linux platform</a>
-            </div>
-          </details>
-          <details name="scenarios">
-            <summary>Process sensor readings when the network is unreliable</summary>
-            <div class="scenario-body">
-              <p>A device needs to act on sensor readings even when its connection to a remote service drops.</p>
-              <dl><div><dt>Proposed approach</dt><dd>Test which readings the device can process locally. Store the results on the device and send them to the application when connectivity returns.</dd></div><div><dt>Potential outcome</dt><dd>Time-sensitive functions could continue during an outage, with results available to the remote application afterward.</dd></div></dl>
-              <a href="#contact" data-interest="Edge processing">Discuss edge processing</a>
-            </div>
-          </details>
+    <section class="scenario-section section" id="scopes" aria-labelledby="scenarios-title">
+      <div class="wrap">
+        <h2 id="scenarios-title">Example project scopes</h2>
+        <p class="scope-intro">Each scope starts with a question about real hardware and shows how we’d test it and what your team could learn from the results.</p>
+        <div class="scope-browser">
+          <div class="scenario-list">
+            <details name="scenarios">
+              <summary>Motion controller testing</summary>
+              <div class="scenario-body">
+                <h3>Test a motion controller before machine trials</h3>
+                <p>A controls team needs to check how its drive controller responds when encoder feedback drops out under load.</p>
+                <dl>
+                  <div><dt>Proposed approach</dt><dd>Use ROS 2 to send the physical controller’s commands to a joint model in Gazebo and return simulated encoder readings through the bench interface. Vary the load, interrupt the feedback and measure the response at the controller output.</dd></div>
+                  <div><dt>Potential outcome</dt><dd>The team could replay the same fault after each firmware change and compare response times before running the physical machine.</dd></div>
+                </dl>
+                <a href="#contact" data-interest="Motion controller HIL testing">Discuss a HIL bench</a>
+              </div>
+            </details>
+            <details name="scenarios">
+              <summary>Machine control systems</summary>
+              <div class="scenario-body">
+                <h3>Build a Qt operator interface for a five-axis CNC machine</h3>
+                <p>A machine builder needs an operator panel that shows all five axis positions and explains why a machining program has paused.</p>
+                <dl>
+                  <div><dt>Proposed approach</dt><dd>Connect the Qt interface to the CNC kernel’s command and status APIs. Run a sample program on the test bench and check that the panel reflects axis positions, feed holds and alarms reported by the kernel.</dd></div>
+                  <div><dt>Potential outcome</dt><dd>Operators could see where a program stopped and why. The controls team could replay the same sequence to check the interface after a kernel update.</dd></div>
+                </dl>
+                <a href="#contact" data-interest="Five-axis CNC integration">Discuss CNC integration</a>
+              </div>
+            </details>
+            <details name="scenarios">
+              <summary>Sensor board verification</summary>
+              <div class="scenario-body">
+                <h3>Qualify a new sensor board against the previous revision</h3>
+                <p>A component change affects the sensor input. QA needs to know whether the same firmware still reports accurate readings across both board revisions.</p>
+                <figure class="revision-comparison">
+                  <img src="assets/board-comparison.svg" width="420" height="180" alt="Illustrative reading errors at low, mid and high inputs. Both revisions are within tolerance at low and mid input. At high input, only revision B exceeds the upper limit.">
+                  <figcaption>Example readings from the same test on two board revisions.</figcaption>
+                </figure>
+                <dl>
+                  <div><dt>Proposed approach</dt><dd>Apply known inputs near the bottom, middle and top of the measurement range. Run the same sequence on both boards, power-cycle them and repeat. Compare the reported values with the agreed tolerances.</dd></div>
+                  <div><dt>Potential outcome</dt><dd>A reusable bench script and a side-by-side record of expected and measured values would show which checks passed and which differences need investigation.</dd></div>
+                </dl>
+                <a href="#contact" data-interest="Sensor board verification">Discuss board verification</a>
+              </div>
+            </details>
+            <details name="scenarios">
+              <summary>Equipment connectivity</summary>
+              <div class="scenario-body">
+                <h3>Connect older equipment to a monitoring system</h3>
+                <p>A machine reports measurements over a serial connection. The monitoring application cannot read its protocol.</p>
+                <dl><div><dt>Proposed approach</dt><dd>Read the measurements through a gateway and map each value and unit to the field the application expects.</dd></div><div><dt>Potential outcome</dt><dd>Operators could monitor readings in their existing application while keeping the machine in service.</dd></div></dl>
+                <a href="#contact" data-interest="Equipment connectivity">Discuss equipment connectivity</a>
+              </div>
+            </details>
+            <details name="scenarios">
+              <summary>Linux field updates</summary>
+              <div class="scenario-body">
+                <h3>Prepare a Linux prototype for field updates</h3>
+                <p>The prototype runs on the bench. Before shipping it, the team needs a repeatable installation and a way to recover if an update fails.</p>
+                <dl><div><dt>Proposed approach</dt><dd>Define the build in Yocto, capture startup diagnostics, and interrupt an update on the target hardware to test recovery.</dd></div><div><dt>Potential outcome</dt><dd>The team could recreate a known release and verify its recovery procedure before sending updates to devices in the field.</dd></div></dl>
+                <a href="#contact" data-interest="Embedded Linux platform">Discuss a Linux platform</a>
+              </div>
+            </details>
+            <details name="scenarios">
+              <summary>Offline sensor processing</summary>
+              <div class="scenario-body">
+                <h3>Process sensor readings when the network is unreliable</h3>
+                <p>A device needs to act on sensor readings even when its connection to a remote service drops.</p>
+                <dl><div><dt>Proposed approach</dt><dd>Test which readings the device can process locally. Store the results on the device and send them to the application when connectivity returns.</dd></div><div><dt>Potential outcome</dt><dd>Time-sensitive functions could continue during an outage, with results available to the remote application afterward.</dd></div></dl>
+                <a href="#contact" data-interest="Edge processing">Discuss edge processing</a>
+              </div>
+            </details>
+          </div>
         </div>
       </div>
     </section>
 
     <section class="wrap section products" id="products" aria-labelledby="products-title">
-      <h2 id="products-title">Our products</h2>
-      <article class="product-entry">
-        <h3><img src="assets/clinnect-light-400x100.png" width="200" height="50" alt="Clinnect"></h3>
-        <div>
-          <p>Clinnect collects readings from supported medical devices and delivers them to clinical software. Support depends on the device model, its interface, and the receiving system.</p>
-          <p>The platform is in technical validation and pilot deployments.</p>
-          <div class="product-links"><a href="https://clinnect.health/">Visit Clinnect</a></div>
-        </div>
-      </article>
+      <h2 id="products-title">Projects</h2>
+      <div class="project-list">
+        <article class="project-item">
+          <h3><img src="assets/clinnect-light-400x100.png" width="144" height="36" alt="Clinnect"></h3>
+          <p>Clinnect brings readings from compatible medical devices into clinical software. The platform is in technical validation and pilot deployments.</p>
+          <a href="https://clinnect.health/">Visit Clinnect</a>
+        </article>
+        <article class="project-item">
+          <h3><span class="project-brand">SupersonicBee</span><span class="project-wordmark">Comb<span>Rover</span></span></h3>
+          <p>An open-source robot with ROS packages for starting its software on the hardware.</p>
+          <a href="https://github.com/mh-Robotics/jimmbot_robot">View jimmBOT source</a>
+        </article>
+        <article class="project-item">
+          <h3><span class="project-brand">SupersonicBee</span><span class="project-wordmark">Mass<span>Calculator</span></span></h3>
+          <p>An open-source C++ library for estimating a part’s mass from its geometry and material. It supports STL models and DXF profiles with a specified thickness.</p>
+          <a href="https://github.com/MassCalculator/masscalculator-core">Explore the C++ library</a>
+        </article>
+      </div>
     </section>
 
     <section class="company-section section" id="company" aria-labelledby="company-title">
       <span class="anchor-alias" id="approach" aria-hidden="true"></span>
-      <div class="wrap">
-        <div class="company-top">
-          <h2 id="company-title">How we work</h2>
-          <p>SupersonicBee is an independent engineering company based in Kosovo. Alongside client work, we develop our own technology products.</p>
+      <div class="wrap experience-layout">
+        <div class="company-intro">
+          <h2 id="company-title">Engineering experience</h2>
+          <p>We’re an independent engineering company in Kosovo. We agree on test criteria with your team, check critical interfaces on the target hardware and build in the diagnostics you’ll need in the field.</p>
         </div>
-        <div class="principles">
-          <article><h3>Define the requirements</h3><p>We start with the people who will use the system, the equipment they have, and how they will judge whether it works.</p></article>
-          <article><h3>Test the uncertain parts</h3><p>If an interface is poorly documented or a device has limited processing power, we test that constraint on the hardware before committing to a design.</p></article>
-          <article><h3>Plan for maintenance</h3><p>We consider how your team will install updates and diagnose faults while we design the software, when those decisions are easier to change.</p></article>
-        </div>
-        <p class="prototypes"><strong>Exploratory prototypes</strong> We use autonomous rover prototypes to explore sensing and navigation. We also investigate network storage for local file access and photo display.</p>
+        <dl class="experience-list">
+          <div>
+            <dt>Machine control systems</dt>
+            <dd>We integrated a Qt operator interface with the CNC kernel for a five-axis machine.</dd>
+          </div>
+          <div>
+            <dt>Embedded Linux security</dt>
+            <dd>Exploring eBPF for tracing runtime events and AI-assisted analysis of device logs to investigate suspicious activity.</dd>
+          </div>
+          <div>
+            <dt>Healthcare software</dt>
+            <dd>Software engineering for a telemedicine platform where patients take guided measurements and review the results with a clinician remotely.</dd>
+          </div>
+          <div>
+            <dt>Real-time video processing</dt>
+            <dd>We worked on the path from FPGA-based frame capture to real-time de-identification of surgical video on the device.</dd>
+          </div>
+          <div>
+            <dt>Surgical robotics</dt>
+            <dd>We used Holoscan to process data on devices used in robot-assisted laparoscopic surgery.</dd>
+          </div>
+        </dl>
       </div>
     </section>
 
-    <section class="wrap section contact-section" id="contact" aria-labelledby="contact-title">
-      <div>
-        <h2 id="contact-title">Discuss your project</h2>
-        <p>Email us a short description of what you need to build or change. If the work involves existing hardware or software, tell us what you use today.</p>
-      </div>
-      <div class="contact-panel">
-        <p id="inquiry-topic" hidden></p>
-        <a class="contact-email" id="inquiry-email" href="mailto:contact@supersonicbee.com?subject=SupersonicBee%20project%20inquiry">contact@supersonicbee.com</a>
+    <section class="wrap section" id="contact" aria-labelledby="contact-title">
+      <div class="contact-section">
+        <div>
+          <h2 id="contact-title">Discuss your project</h2>
+          <p>Which board or device are you working on? Tell us what you need it to do and what you’ve observed on the bench so far.</p>
+        </div>
+        <div class="contact-panel">
+          <p id="inquiry-topic" hidden></p>
+          <a class="contact-email" id="inquiry-email" href="mailto:contact@supersonicbee.com?subject=SupersonicBee%20project%20inquiry">contact@supersonicbee.com</a>
+        </div>
       </div>
     </section>
   </main>

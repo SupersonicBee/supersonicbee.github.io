@@ -46,3 +46,54 @@ document.querySelectorAll('a[href="#contact"]').forEach((link) => {
     inquiryTopic.hidden = !topic;
   });
 });
+
+const scopeBrowser = document.querySelector(".scope-browser");
+
+if (scopeBrowser) {
+  const scopes = Array.from(scopeBrowser.querySelectorAll("details"));
+  const bodies = scopes.map((scope) => scope.querySelector(".scenario-body"));
+  const panels = document.createElement("div");
+  panels.className = "scope-panels";
+  const desktop = matchMedia("(min-width: 761px)");
+  const options = document.createElement("fieldset");
+  options.className = "scope-options";
+  options.setAttribute("aria-labelledby", "scenarios-title");
+
+  function selectPanel(index) {
+    bodies.forEach((body, position) => { body.inert = position !== index; });
+  }
+
+  const selectors = scopes.map((scope, index) => {
+    const label = document.createElement("label");
+    const input = document.createElement("input");
+    input.type = "radio";
+    input.name = "selected-scope";
+    label.append(input, scope.querySelector("summary").textContent);
+    options.append(label);
+    input.addEventListener("change", () => selectPanel(index));
+    return input;
+  });
+
+  function updateScopeLayout() {
+    if (desktop.matches) {
+      const selected = Math.max(0, scopes.findIndex((scope) => scope.open));
+      panels.append(...bodies);
+      scopeBrowser.append(panels);
+      selectPanel(selected);
+      selectors[selected].checked = true;
+      scopeBrowser.prepend(options);
+    } else {
+      options.remove();
+      scopes.forEach((scope, index) => {
+        scope.append(bodies[index]);
+        bodies[index].inert = false;
+        scope.open = false;
+      });
+      panels.remove();
+    }
+    scopeBrowser.classList.toggle("has-selector", desktop.matches);
+  }
+
+  updateScopeLayout();
+  desktop.addEventListener("change", updateScopeLayout);
+}
