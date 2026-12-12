@@ -121,9 +121,9 @@ h1 span { color: var(--violet); }
 .contact-email:hover { color: var(--violet); }
 .contact-email:focus-visible { outline-color: white; }
 .site-footer { background: #f1f1f1; border-top: 1px solid var(--line); }
-.footer-bottom { display: flex; justify-content: space-between; align-items: center; gap: 16px; border-top: 1px solid #cbd2da; padding-block: 22px; color: var(--muted); font-size: .875rem; }
+.footer-bottom { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-block: 22px; color: var(--muted); font-size: .875rem; }
 .footer-bottom nav { display: flex; gap: 24px; }
-.legal-content { flex: 1; padding-block: 64px 80px; max-width: 850px; }
+.legal-content { padding-block: 64px 80px; max-width: 850px; }
 .legal-content h1 { font-size: clamp(2.5rem, 5vw, 4rem); }
 .legal-content h2 { font-size: 1.5rem; margin-top: 32px; }
 .legal-content p { margin-top: 18px; color: var(--muted); }
@@ -131,13 +131,12 @@ h1 span { color: var(--violet); }
 .legal-content dl div { display: grid; grid-template-columns: 1fr 2fr; gap: 20px; padding-block: 15px; border-top: 1px solid var(--line); }
 .legal-content dt { font-weight: 600; }
 .legal-content dd { color: var(--muted); }
-.legal-page .footer-bottom { border-top: 0; }
 @media screen {
   body { height: 100vh; height: 100dvh; display: grid; grid-template-rows: auto minmax(0, 1fr); }
   .site-header, .page-scroll { overflow-y: auto; scrollbar-gutter: stable; }
-  .page-scroll { position: relative; scroll-padding-block-start: 18px; }
+  .page-scroll { display: flex; flex-direction: column; position: relative; scroll-padding-block-start: 18px; }
   .page-scroll { scroll-behavior: smooth; }
-  .legal-page .page-scroll { display: flex; flex-direction: column; }
+  main { flex: 1 0 auto; }
 }
 @media (max-width: 1050px) {
   .wrap { width: calc(100% - 64px); }
