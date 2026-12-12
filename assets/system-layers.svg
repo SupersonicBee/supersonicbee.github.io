@@ -1,4 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="302" viewBox="0 0 480 302">
+  <style>
+    /* Enlarge labels when the diagram is displayed at a small size. */
+    @media (max-width: 400px) { text { font-size: 20px; } }
+  </style>
   <defs>
     <pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse">
       <circle cx="1" cy="1" r=".8" fill="#486176"/>
