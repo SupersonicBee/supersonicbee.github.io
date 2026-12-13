@@ -1,3 +1,4 @@
+@font-face { font-family: "Noto Sans"; src: url("assets/noto-sans.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
 :root {
   --ink: #182e49;
   --navy: #1e3a5f;
@@ -11,11 +12,11 @@
   --header-height: 74px;
 }
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--white); color: var(--ink); font-family: "Inter", Arial, sans-serif; font-size: 1rem; line-height: 1.65; -webkit-font-smoothing: antialiased; }
+body { margin: 0; background: var(--white); color: var(--ink); font-family: "Noto Sans", Arial, sans-serif; font-size: 1rem; line-height: 1.65; -webkit-font-smoothing: antialiased; }
 h1, h2, h3, p, figure, dl, dd { margin: 0; }
-h1, h2, h3 { font-weight: 550; line-height: 1.12; letter-spacing: -.045em; }
+h1, h2, h3 { font-weight: 550; line-height: 1.12; letter-spacing: -.03em; }
 h2 { font-size: clamp(2rem, 3.7vw, 3.3rem); }
-h3 { font-size: 1.35rem; }
+h3 { font-size: 1.35rem; letter-spacing: -.015em; }
 a { color: inherit; text-underline-offset: .25em; text-decoration-thickness: 1px; }
 a:hover { color: var(--violet); }
 a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid var(--violet); outline-offset: 5px; }
@@ -36,7 +37,6 @@ button, summary { font: inherit; }
 .header-inner nav .nav-contact { border-left: 1px solid var(--line); padding-left: 28px; color: var(--violet); }
 .menu-toggle { display: none; border: 1px solid var(--line); padding: 7px 12px; color: var(--ink); background: white; border-radius: 0; cursor: pointer; }
 .hero { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: clamp(30px, 5vw, 80px); align-items: center; padding-block: clamp(38px, 5vw, 72px); }
-.legal-content h1 { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; letter-spacing: -.055em; }
 .hero h1 { font-size: clamp(2.8rem, 4.8vw, 4.65rem); line-height: 1.04; }
 .hero h1 em { color: var(--violet); font-style: normal; }
 .hero-copy p { max-width: 48ch; margin-top: 22px; font-size: 1.08rem; line-height: 1.55; }
@@ -50,12 +50,12 @@ button, summary { font: inherit; }
 .project-item { display: grid; grid-template-columns: minmax(140px, .8fr) minmax(0, 2fr) minmax(120px, .65fr); gap: 16px 32px; align-items: center; padding-block: 26px; border-top: 1px solid var(--line); }
 .project-item h3 { font-size: 1.45rem; }
 .project-brand { display: block; margin-bottom: .25rem; color: var(--muted); font-size: .875rem; font-weight: 550; letter-spacing: 0; }
-.project-wordmark { color: var(--ink); font-size: 1.3rem; font-weight: 750; letter-spacing: -.045em; }
+.project-wordmark { color: var(--ink); font-size: 1.3rem; font-weight: 750; letter-spacing: -.03em; }
 .project-wordmark span { color: var(--violet); font-weight: 400; }
 .project-item p { max-width: 60ch; color: var(--muted); }
 .project-item a { justify-self: start; font-size: .9375rem; font-weight: 600; }
 .legal-content a { overflow-wrap: anywhere; }
-h1 { font-size: clamp(2.8rem, 4.8vw, 4.4rem); font-weight: 550; line-height: 1.04; letter-spacing: -.055em; }
+h1 { font-size: clamp(2.8rem, 4.8vw, 4.4rem); font-weight: 550; line-height: 1.04; letter-spacing: -.04em; }
 h1 span { color: var(--violet); }
 .button { display: inline-block; border-radius: 6px; padding: 12px 20px; background: var(--navy); color: white; border: 1px solid var(--navy); font-size: .9375rem; font-weight: 650; text-decoration: none; transition: background-color .15s, border-color .15s; }
 .button:hover { background: var(--violet); border-color: var(--violet); color: white; }
@@ -146,7 +146,7 @@ h1 span { color: var(--violet); }
 }
 @media (max-width: 900px) {
   .hero { grid-template-columns: 1fr; gap: 26px; }
-  .hero h1 { font-size: clamp(2.05rem, 7.5vw, 2.8rem); }
+  .hero h1 { font-size: clamp(1.8rem, 8.4vw, 2.8rem); }
 }
 @media (max-width: 760px) {
   :root { --header-height: 70px; }
